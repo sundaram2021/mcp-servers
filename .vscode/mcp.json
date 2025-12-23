@@ -1,0 +1,63 @@
+{
+	"servers": {
+		"memory-mcp": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"./dist/index.js"
+			],
+			"cwd": "${workspaceFolder}/memory-mcp",
+			"dev": {
+				"watch": "dist/**/*.js",
+				"debug": {
+					"type": "node"
+				}
+			}
+		},
+		"project-setup": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"./dist/index.js"
+			],
+			"cwd": "${workspaceFolder}/project-bootstrap-mcp",
+			"dev": {
+				"watch": "dist/**/*.js",
+				"debug": {
+					"type": "node"
+				}
+			}
+		},
+		"docker-mcp-controller": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"./dist/index.js"
+			],
+			"cwd": "${workspaceFolder}/docker-control-mcp",
+			"dev": {
+				"watch": "dist/**/*.js",
+				"debug": {
+					"type": "node"
+				}
+			}
+		},
+		"prompt-enhancer": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"./dist/index.js"
+			],
+			"cwd": "${workspaceFolder}/prompt-enhancer-mcp",
+			"dev": {
+				"watch": "dist/**/*.js",
+				"debug": {
+					"type": "node"
+				}
+			}
+		}
+	},
+	"inputs": [
+		
+	]
+}
